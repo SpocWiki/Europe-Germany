@@ -1,7 +1,7 @@
 ---
 aliases:
   - Lahn-Dill-Kreis
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note
